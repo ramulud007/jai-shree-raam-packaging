@@ -1,0 +1,71 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        gold: {
+          50: '#fffdf0',
+          100: '#fef9c3',
+          200: '#fef08a',
+          300: '#fde047',
+          400: '#facc15',
+          500: '#D4AF37',
+          600: '#b8960e',
+          700: '#92740a',
+          800: '#78600c',
+          900: '#64510f',
+        },
+        crimson: {
+          50: '#fff1f1',
+          100: '#ffe1e1',
+          200: '#ffc7c7',
+          300: '#ff9c9c',
+          400: '#ff6060',
+          500: '#f83b3b',
+          600: '#e51a1a',
+          700: '#C41E3A',
+          800: '#8B0000',
+          900: '#5a0000',
+          950: '#3d0000',
+        },
+        dark: {
+          50: '#f6f6f6',
+          100: '#e7e7e7',
+          200: '#d1d1d1',
+          300: '#b0b0b0',
+          400: '#888888',
+          500: '#6d6d6d',
+          600: '#5d5d5d',
+          700: '#4f4f4f',
+          800: '#454545',
+          900: '#3d3d3d',
+          950: '#1a1a1a',
+        },
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-out',
+        'slide-up': 'slideUp 0.6s ease-out',
+        'pulse-gold': 'pulseGold 2s ease-in-out infinite',
+        'float': 'float 3s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        slideUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+        pulseGold: { '0%, 100%': { boxShadow: '0 0 0 0 rgba(212,175,55,0.4)' }, '50%': { boxShadow: '0 0 0 10px rgba(212,175,55,0)' } },
+        float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-10px)' } },
+      },
+      boxShadow: {
+        gold: '0 4px 20px rgba(212,175,55,0.3)',
+        'gold-lg': '0 8px 40px rgba(212,175,55,0.4)',
+        crimson: '0 4px 20px rgba(139,0,0,0.3)',
+        luxury: '0 20px 60px rgba(0,0,0,0.3)',
+      },
+    },
+  },
+  plugins: [],
+};
